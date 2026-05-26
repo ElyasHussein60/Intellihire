@@ -1,0 +1,11 @@
+Candidate Name: Daniel Tan
+
+Skills:
+JavaScript, React, Node.js, MongoDB, REST API
+
+Experience:
+Built a web-based task management system using React and Node.js. Created REST APIs, managed MongoDB databases, and implemented user authentication features.
+
+Education:
+Bachelor of Software Engineering
+

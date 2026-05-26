@@ -1,0 +1,38 @@
+Job Title: Senior Backend Engineer
+Company: NovaTech Solutions
+Location: Kuala Lumpur, Malaysia (Hybrid)
+Department: Engineering
+
+About the Role:
+NovaTech Solutions is looking for a Senior Backend Engineer to join our growing platform team. You will be responsible for designing and building scalable, high-performance backend systems that power our SaaS product used by over 200,000 users across Southeast Asia. You will work closely with frontend engineers, DevOps, and product managers to ship reliable features at pace.
+
+Key Responsibilities:
+- Design and implement RESTful and GraphQL APIs using Python (FastAPI or Django REST Framework)
+- Build and maintain microservices architecture deployed on AWS
+- Write efficient SQL and NoSQL queries (PostgreSQL, Redis)
+- Implement CI/CD pipelines using GitHub Actions or Jenkins
+- Conduct code reviews and mentor junior engineers
+- Optimise system performance, identify bottlenecks, and lead incident response
+- Collaborate with cross-functional teams in an Agile/Scrum environment
+- Write comprehensive unit and integration tests (pytest, coverage > 80%)
+
+Requirements:
+- 4+ years of backend engineering experience
+- Strong proficiency in Python; secondary language (Go or Node.js) is a plus
+- Solid understanding of distributed systems, caching strategies, and message queues (RabbitMQ, Kafka)
+- Experience with Docker and Kubernetes
+- Familiarity with cloud platforms (AWS preferred: EC2, RDS, S3, Lambda)
+- Strong grasp of software design patterns and SOLID principles
+- Experience with relational databases and query optimisation
+- Good communication skills and ability to work in a remote-friendly team
+
+Nice to Have:
+- Contributions to open-source projects
+- Experience with machine learning pipelines or data engineering
+- Familiarity with Terraform or infrastructure-as-code tools
+
+What We Offer:
+- Competitive salary (RM 8,000 – RM 14,000/month)
+- Flexible hybrid working arrangement
+- Annual learning and development budget (RM 3,000)
+- Medical and dental coverage

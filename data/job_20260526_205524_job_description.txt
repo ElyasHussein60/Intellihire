@@ -1,0 +1,53 @@
+Job Title: Junior Software Developer
+
+Job Type: Full-time
+Location: Kuala Lumpur, Malaysia / Hybrid
+Experience Level: Entry-level to Junior
+
+Job Description
+
+We are looking for a motivated Junior Software Developer to join our technology team. The candidate will be responsible for developing, testing, and maintaining web applications using modern programming tools and frameworks. This role is suitable for someone with strong problem-solving skills, basic software development knowledge, and a willingness to learn new technologies.
+
+Responsibilities
+
+Develop and maintain web applications using Python, JavaScript, or related technologies.
+
+Work with databases such as MySQL, PostgreSQL, or MongoDB.
+
+Build and integrate REST APIs for application features.
+
+Assist in testing, debugging, and improving existing software systems.
+
+Collaborate with designers, developers, and project managers.
+
+Write clean, readable, and well-documented code.
+
+Use Git for version control and team collaboration.
+
+Required Skills
+
+Python or JavaScript
+
+HTML, CSS, and basic frontend development
+
+SQL or database management
+
+API integration
+
+Git and GitHub
+
+Basic understanding of software development lifecycle
+
+Problem-solving and logical thinking
+
+Preferred Skills
+
+React or Vue.js
+
+Node.js, Django, Flask, or FastAPI
+
+Streamlit or data dashboard tools
+
+Basic machine learning knowledge
+
+Cloud deployment knowledge such as AWS, Azure, or Google Cloud

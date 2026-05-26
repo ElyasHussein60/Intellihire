@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+sentence-transformers
+scikit-learn
+pandas
+numpy
+openai
+python-dotenv
+markdown

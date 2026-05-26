@@ -1,0 +1,11 @@
+Candidate Name: Siti Hajar Ahmad
+
+Skills:
+Python, pandas, NumPy, machine learning, data visualization
+
+Experience:
+Created a customer churn prediction model using Python and machine learning. Performed data cleaning, feature selection, and model evaluation using real-world datasets.
+
+Education:
+Bachelor of Data Science
+

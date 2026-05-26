@@ -1,0 +1,10 @@
+Candidate Name: Priya Nair
+
+Skills:
+HTML, CSS, JavaScript, UI/UX design, Figma
+
+Experience:
+Designed and developed responsive landing pages for small businesses. Created wireframes using Figma and implemented frontend layouts using HTML, CSS, and JavaScript.
+
+Education:
+Diploma in Multimedia Computing
